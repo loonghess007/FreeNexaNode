@@ -22,3 +22,4 @@
 - `/healthz` 是健康检查接口。
 - 首页是普通小站页面,节点路径只有知道 UUID 的人能访问。
 - Xray-core 版本在 `scripts/download-xray.js` 里固定并校验 SHA256,升级改 `XRAY_VERSION` 即可。
+
